@@ -18,4 +18,5 @@ A PackGo hi haurà diferents usuaris:
 - **Clients:** podran consultar on està el seu paquet.
 
 L'objectiu és organitzar millor els repartiments i evitar problemes amb els paquets.
-<img src="SISTEMA.png" alt="Esquema del projecte PackGo" width="300">
+<br>
+<img src="SISTEMA.png" alt="Esquema del projecte PackGo" width="500">
